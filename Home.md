@@ -2,7 +2,7 @@ Welcome to the Lufy wiki!
 
 ## Documentations
 
-[Taches](https://github.com/Futurolan/Lufy/wiki/Command-Line-Interface)
+[Command Line Interface](https://github.com/Futurolan/Lufy/wiki/Command-Line-Interface)
 
 ## Procédures
 
