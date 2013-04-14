@@ -2,4 +2,4 @@ Welcome to the Lufy wiki!
 
 ## Procédures
 
-Import/export de base de données
+[Import/Export de la base de données](https://github.com/Futurolan/Lufy/wiki/Import-Export-de-la-base-de-donn%C3%A9es)
