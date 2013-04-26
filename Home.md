@@ -2,8 +2,8 @@ Welcome to the Lufy wiki!
 
 ## Documentations
 
-[Command Line Interface](https://github.com/Futurolan/Lufy/wiki/Command-Line-Interface)
-[Git](https://https://github.com/Futurolan/Lufy/wiki/Git)
+* [Command Line Interface](https://github.com/Futurolan/Lufy/wiki/Command-Line-Interface)
+* [Git](https://https://github.com/Futurolan/Lufy/wiki/Git)
 
 ## Procédures
 
