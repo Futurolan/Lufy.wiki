@@ -48,11 +48,11 @@
 
 #### Ajouter un tag
 
-<pre>git tag <name_of_tag></pre>
+<pre>git tag name_of_tag</pre>
 
 #### Supprimer un tag
 
-<pre>git tag -d <name_of_tag></pre>
+<pre>git tag -d name_of_tag</pre>
 
 #### Pousser un tag sur le dépôt distant
 
