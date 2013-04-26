@@ -29,7 +29,7 @@
 
 <pre>git clone url_du_depot</pre>
 
-  _par exemple : git clone http://debian.openevents.fr/gitweb/oenet/.git_
+  _par exemple : git clone http://repository.fr/git/.git_
 
   Si le message suivant apparaît : _warning: remote HEAD refers to nonexistent ref, unable to checkout_, saisir la commande suivante "git update-server-info"
 
