@@ -40,31 +40,51 @@
 
 ## Utilisation avancée
 
-### Lister les branches
+### Tags
+
+#### Lister les tags
+
+<pre>git tag</pre>
+
+#### Ajouter un tag
+
+<pre>git tag <name_of_tag></pre>
+
+#### Supprimer un tag
+
+<pre>git tag -d <name_of_tag></pre>
+
+#### Pousser un tag sur le dépôt distant
+
+<pre>git push --tags</pre>
+
+### Branches
+
+#### Lister les branches
 
 <pre>git branch</pre>
 
-### Ajouter une branche sur le dépôt local
+#### Ajouter une branche sur le dépôt local
 
 <pre>git branch name_of_branch</pre>
 
-### Changer de branche
+#### Changer de branche
 
 <pre>git checkout name_of_branch</pre>
 
-### Ajouter une branche et la sélectionner
+#### Ajouter une branche et la sélectionner
 
 <pre>git checkout -b name_of_branch</pre>
 
-### Pousser une branche sur le dépôt distant
+#### Pousser une branche sur le dépôt distant
 
 <pre>git push origin name_of_branch</pre>
 
-### Supprimer une branche du dépôt distant
+#### Supprimer une branche du dépôt distant
 
 <pre>git push origin :name_of_branch</pre>
 
-### Merger une branche
+#### Merger une branche
 
 Revenir sur la branche master
 
