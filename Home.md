@@ -17,4 +17,5 @@ Welcome to the Lufy wiki!
 
 ### Développeur
 
+* [[CSS et mise en page]]
 * [[Git]]
