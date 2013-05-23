@@ -1,4 +1,4 @@
-Welcome to the Lufy wiki!
+Bienvenue sur le wiki du projet Lufy !
 
 ## Procédures
 
