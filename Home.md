@@ -8,16 +8,12 @@ Welcome to the Lufy wiki!
 ## Documentations
 
 ### Utilisateur
-
+* [[Guide du rédacteur]]
 
 ### Administrateur
-
-* [[Guide du rédacteur]]
 * [[Mode maintenance]]
 * [[Command Line Interface]]
 
-
 ### Développeur
-
 * [[CSS et mise en page]]
 * [[Git]]
