@@ -13,6 +13,7 @@ Welcome to the Lufy wiki!
 ### Administrateur
 
 * [[Guide du rédacteur]]
+* [[Mode maintenance]]
 * [[Command Line Interface]]
 
 
