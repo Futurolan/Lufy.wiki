@@ -4,4 +4,4 @@ Deux solutions pour activer le mode maintenance :
 * En ligne de commande : `php symfony lufy:maintenance <nom_de_l_application>`
 * En FTP : créer un fichier dans `data/lock/` nommé `<nom_de_l_application>.lck`
 
-Pour le désactiver il suffira d’exécuter la commande une deuxième ou de supprimer le fichier .lck crée précédemment.
+Pour le désactiver il suffira d’exécuter la commande une deuxième fois ou de supprimer le fichier .lck crée précédemment.
