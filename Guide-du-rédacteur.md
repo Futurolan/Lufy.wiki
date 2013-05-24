@@ -2,8 +2,8 @@
 
 ### Titres
 
-Différents niveaux de titre sont disponibles.
-* `<h2></h2>` Titre principal afficher en haut de page
+Différents niveaux de titres sont disponibles.
+* `<h2></h2>` Titre principal affiché en haut de page
 * `<h3></h3>` Sous titre
 * `<h4></h4>` Sous-sous titre
 
