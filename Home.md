@@ -15,5 +15,7 @@ Bienvenue sur le wiki du projet Lufy !
 * [[Command Line Interface]]
 
 ### Développeur
+* Frontend
+ * [[Team]]
 * [[CSS et mise en page]]
 * [[Git]]
