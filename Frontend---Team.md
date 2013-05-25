@@ -12,9 +12,15 @@ Affiche la fiche de l'équipe, les joueurs présents et les actions de managemen
 
 ### New
 
+Formulaire de création d'une équipe
+
 ### Edit
 
+Formulaire d'édition d'une équipe
+
 ### Delete
+
+Supprime une équipe. Les membres seront également supprimés.
 
 ### Players
 * Paramètres GET
@@ -34,7 +40,7 @@ Ajoute un joueur dans l'équipe
  * team_id
  * user_id
 
-Supprime un joueur de l'équipe
+Supprime un joueur de l'équipe.
 
 ### SetPlayer
 * Paramètres GET
