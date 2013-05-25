@@ -28,14 +28,14 @@ Supprime une équipe. Les membres seront également supprimés.
 
 Page de gestion de la composition de l'équipe
 
-### AddPlayer
+### AddMember
 * Paramètres GET
  * team_id
  * user_id
 
 Ajoute un joueur dans l'équipe
 
-### DeletePlayer
+### DeleteMember
 * Paramètres GET
  * team_id
  * user_id
