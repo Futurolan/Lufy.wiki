@@ -102,9 +102,12 @@ Merger la branche
 
 ### receive.denyCurrentBranch
 
-  #/path/to/repository/.git/config
+* `vi /path/to/repository/.git/config`
+
+```
 [receive]
-        denyCurrentBranch = false 
+        denyCurrentBranch = false
+```
 
 ### Cas d'un repository contenant plusieurs branches
 
