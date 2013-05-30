@@ -17,5 +17,6 @@ Bienvenue sur le wiki du projet Lufy !
 ### Développeur
 * Frontend
  * [[Team]]
+ * [[User]]
 * [[CSS et mise en page]]
 * [[Git]]
