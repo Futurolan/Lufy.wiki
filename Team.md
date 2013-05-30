@@ -1,12 +1,16 @@
 ## Actions
 
 ### Index
+* Paramètres SESSION
+ * id - sf_guard_user
 
 Affiche la liste des équipes du joueur connecté.
 
 ### View
 * Paramètres GET
- * team_id
+ * id_team - team
+* Paramètres SESSION
+ * id - sf_guard_user
 
 Affiche la fiche de l'équipe, les joueurs présents et les actions de management en fonction des permissions de l'utilisateur
 
@@ -19,19 +23,27 @@ Formulaire de création d'une équipe
 Formulaire d'édition d'une équipe
 
 ### Delete
+* Paramètres GET
+ * id_team - team
+* Paramètres SESSION
+ * id - sf_guard_user
 
 Supprime une équipe. Les membres seront également supprimés.
 
 ### Players
 * Paramètres GET
- * team_id
+ * id_team - team
+* Paramètres SESSION
+ * id - sf_guard_user
 
 Page de gestion de la composition de l'équipe
 
 ### AddMember
 * Paramètres GET
- * team_id
- * user_id
+ * id_team - team
+ * id - sf_guard_user
+* Paramètres SESSION
+ * id - sf_guard_user
 
 Ajoute un joueur dans l'équipe
 
