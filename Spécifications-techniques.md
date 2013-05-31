@@ -45,7 +45,9 @@ php check_configuration.php
 php symfony doctrine:build --all --and-data-load
 ```
 
-# Comprendre les labels GitHub
+# Gestion du projet GitHub
+
+## Comprendre les labels 
 
 * Correction : Ticket qui se rapporte à une correction à effectuer sur du code existant
 * Évolution : Ticket qui se rapporte à du code existant à faire évoluer
