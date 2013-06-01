@@ -17,8 +17,6 @@ Bienvenue sur le wiki du projet Lufy !
 ### Développeur
 
 * [Spécifications techniques](https://github.com/Futurolan/Lufy/wiki/Sp%C3%A9cifications-techniques)
-* [Environnement de production](https://github.com/Futurolan/Lufy/wiki/Sp%C3%A9cifications-techniques#environnement-de-production)
-
 
 * Frontend
  * [[Team]]
