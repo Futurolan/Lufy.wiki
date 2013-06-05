@@ -31,7 +31,6 @@ Le projet utilisant le framework symfony, le code doit au maximum respecté les 
 * Framework php : [symfony 1.4](http://symfony.com/legacy)
 * ORM : Doctrine 1.2
 * Paquets Deb : apache2 mysql-server php5 phpmyadmin php-apc
-* Nom de domaine en local .lan afin de faire fonctionner le captcha
 
 ## Installation
 
@@ -45,6 +44,7 @@ vi config/databases.yml
 php check_configuration.php
 php symfony doctrine:build --all --and-data-load
 ```
+* Nom de domaine en local .lan afin de faire fonctionner le captcha
 
 # Gestion du projet GitHub
 
